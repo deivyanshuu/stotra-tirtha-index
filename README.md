@@ -2,7 +2,7 @@
 
 Where the stotras, kavachas, sahasranamas, gitas and tirthas are found in the Puranas, the Mahabharata and the Ramayana, verse by verse.
 
-- 2,951 hymn passages with their verses. Each hymn has its own page, with a link to its meaning in English and, where a free edition could be matched, its full Sanskrit text
+- 3,666 hymn passages with their verses. Each hymn has its own page, with an explanation, a link to its meaning in English and, where a free edition could be matched, its full Sanskrit text
 - 32,171 entries for 2,021 holy places
 - 238 main works, with the story and where each takes a person from and to
 - 737 hymns that circulate on their own, with the source each one names
