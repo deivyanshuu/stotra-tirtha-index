@@ -171,3 +171,14 @@ table{border-collapse:collapse;width:100%;font-size:.95rem} th{text-align:left;f
 .tabs{display:flex;flex-wrap:wrap;gap:0 var(--s5);border-bottom:1px solid var(--rule);margin-bottom:var(--s5)} .tabs a{color:var(--muted);text-decoration:none;font:500 1.2rem/1.2 var(--display);padding:var(--s3) 0;border-bottom:2px solid transparent;margin-bottom:-1px} .tabs a:hover{color:var(--ink)} .tabs a[aria-current]{color:var(--ink);border-bottom-color:var(--accent)}
 .prose p{max-width:var(--measure)}
 .empty{padding:var(--s6) 0;color:var(--ink-2)}
+/* ---------- one hymn ---------- */
+.row .note{color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.go{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s5);font-size:.95rem;font-weight:600} .go a{text-decoration-color:var(--accent)}
+a.btn.as{display:inline-flex;align-items:center;text-decoration:none;white-space:normal;line-height:1.25;padding-top:var(--s2);padding-bottom:var(--s2)} a.btn.as:hover{color:var(--paper)}
+.sec .meta,.meta.mb{color:var(--muted);font-size:.95rem;max-width:var(--measure)} .meta.mb{margin-bottom:var(--s6)} .btns{margin-bottom:var(--s3)}
+.links{list-style:none;margin-top:var(--s2)} .links li{padding:var(--s1) 0} .links small{color:var(--muted);font-size:.88rem;margin-left:var(--s1)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--s4) var(--s5);margin:var(--s5) 0 0;padding-top:var(--s5);border-top:1px solid var(--rule)} .facts dd{margin:var(--s1) 0 0;overflow-wrap:anywhere}
+.full{margin-bottom:var(--s5)} .fv{display:grid;grid-template-columns:2.6rem minmax(0,1fr);gap:var(--s3);padding:var(--s4) 0;border-top:1px solid var(--rule)} .fv:first-child{border-top:0;padding-top:0} .fv small{font:500 1.05rem/1.9 var(--display);color:var(--accent)}
+.fv p{margin:0;overflow-wrap:anywhere} .fv .dvn{font-size:1.2rem;line-height:1.9} .fv .rom{font-style:italic;color:var(--ink-2)}
+.row>div{min-width:0} .row h3,.row .meta,details.work h3{overflow-wrap:anywhere}
+.ph h1{overflow-wrap:anywhere}
